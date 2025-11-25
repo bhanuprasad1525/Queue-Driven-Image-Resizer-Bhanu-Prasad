@@ -69,3 +69,6 @@ From VS Code:
   - Configuration → Application Settings
   - Restart App.
 
+NOTE : 
+   - Azure Storage Account : practicestorage21 
+
