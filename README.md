@@ -1,13 +1,13 @@
-Queue-Driven Image Resizer using Azure Functions, Blob Storage & Queues
+# Queue-Driven Image Resizer using Azure Functions, Blob Storage & Queues
 
 Project Overview : 
+
 This project implements an asynchronous, queue-driven image processing pipeline using:
   Azure Functions (Python)
   Azure Storage Queues
   Azure Blob Storage
   Pillow (PIL)
 
-What it does :
   - A client uploads an image via an HTTP endpoint (/api/upload)
   - The image is stored in Blob Storage under uploads/
   - A message is pushed into the Storage Queue image-jobs
